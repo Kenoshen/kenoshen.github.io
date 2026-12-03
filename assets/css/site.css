@@ -114,6 +114,22 @@ footer { padding: 32px 0; text-align: center; color: var(--muted); font-size: 13
 .showcase .shots.devices.two img:nth-child(2) { width: 150px; transform: translate(30%, -22%) rotate(4deg); }
 .showcase:hover .shots.devices.two img:nth-child(2) { transform: translate(40%, -24%) rotate(6deg); }
 
+/* Other projects: compact cards under the showcase tiles */
+.other { margin-top: 56px; }
+.other h3 { font-size: 18px; margin: 0 0 4px; }
+.other .section-sub { margin-bottom: 18px; font-size: 15px; }
+.other-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.other-item {
+  display: flex; gap: 14px; align-items: flex-start;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px;
+  color: var(--text); transition: border-color .15s, transform .15s;
+}
+.other-item:hover { text-decoration: none; border-color: var(--accent); transform: translateY(-2px); }
+.other-item img { width: 44px; height: 44px; border-radius: 10px; flex-shrink: 0; }
+.other-item strong { display: block; font-size: 16px; }
+.other-item .meta { display: block; font-family: "JetBrains Mono", monospace; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+.other-item p { margin: 0; font-size: 14px; color: var(--muted); }
+
 /* Desktop + phone composition for SaaS tiles */
 .showcase .shots.devices img { width: auto; border-radius: 10px; }
 .showcase .shots.devices img:nth-child(1) { width: 92%; transform: translate(-56%, -60%); }

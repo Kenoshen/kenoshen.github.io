@@ -58,6 +58,10 @@
 - [Prycebook case study](https://kenoshen.github.io/projects/prycebook.html): Price book and quoting SaaS for HVAC, plumbing, electrical, and other service companies. Live at https://prycebook.com. Go, Templ, HTMX, Postgres, ClickHouse, GCP Cloud Run, Terraform. Plans from $10 to $199 a month. Role: founder and sole engineer.
 - [HiChore case study](https://kenoshen.github.io/projects/hichore.html): Family chore chart for iPhone and iPad, released November 2026. SwiftUI, Postgres, Supabase, offline sync. Role: solo design, code, and release.
 
+### Other projects
+
+- [ScreenHelper](https://kenoshen.github.io/projects/screenhelper.html): Free, open-source macOS menu bar app that fixes which display is main. One hotkey opens an overlay on every screen; it unmirrors, sets the main display, and lines up the rest in one CoreGraphics transaction. Swift, AppKit, SwiftUI. Signed and notarized DMG built by GitHub Actions, with automatic updates through Sparkle. Source: https://github.com/Kenoshen/screenhelper
+
 ## BlindsPortal details
 
 - Retailer integrations. I wrote one Go plugin interface for the whole job lifecycle. The Home Depot plugin polls for new and canceled purchase orders, manages API tokens, syncs notes both ways, and uploads completed forms. Blinds.com and Costco plugins followed with no change to the core job model.
