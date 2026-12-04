@@ -61,6 +61,7 @@
 ### Other projects
 
 - [ScreenHelper](https://kenoshen.github.io/projects/screenhelper.html): Free, open-source macOS menu bar app that fixes which display is main. One hotkey opens an overlay on every screen; it unmirrors, sets the main display, and lines up the rest in one CoreGraphics transaction. Swift, AppKit, SwiftUI. Signed and notarized DMG built by GitHub Actions, with automatic updates through Sparkle. Source: https://github.com/Kenoshen/screenhelper
+- [ViComp](https://github.com/Kenoshen/vicomp): Native macOS app for tracking counseling sessions and billing them to counties as victim's compensation invoices. Local-only: one SQLite file on the Mac, no server or analytics, and invoice PDFs drawn on the device. The only network call is the Sparkle update check. Swift, SwiftUI, SQLite.
 
 ## BlindsPortal details
 
