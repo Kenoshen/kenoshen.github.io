@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ViComp | Michael Wingfield</title>
+  <meta name="description" content="ViComp is a macOS app for tracking counseling sessions and billing them to counties as victim's compensation invoices. All data stays on the Mac.">
+  <meta property="og:title" content="ViComp | Michael Wingfield">
+  <meta property="og:description" content="A macOS app that turns counseling sessions into victim's compensation invoices, with every record kept on the Mac.">
+  <link rel="canonical" href="https://kenoshen.github.io/projects/vicomp.html">
+  <link rel="icon" type="image/png" href="../assets/vicomp/icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ViComp",
+    "url": "https://github.com/Kenoshen/vicomp",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "macOS 13 or later",
+    "description": "macOS app for tracking counseling sessions and billing them to counties as victim's compensation invoices. Data is stored locally in SQLite and never leaves the Mac.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "creator": {
+      "@type": "Person",
+      "name": "Michael Wingfield",
+      "url": "https://kenoshen.github.io/"
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <style>
+    :root {
+      --vc-pink: #d9539f;
+      --vc-orchid: #b14fd0;
+      --vc-violet: #8b5cf6;
+      --hero-bg: linear-gradient(135deg, #e0609f 0%, #b452cf 55%, #8b5cf6 100%);
+    }
+    .case-hero { padding-bottom: 8px; }
+    .keys { width: 100%; border-collapse: collapse; font-size: 15px; }
+    .keys th, .keys td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+    .keys th { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 600; }
+    .keys td:first-child { font-family: "JetBrains Mono", monospace; white-space: nowrap; }
+    .keys td:last-child { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="wrap">
+      <a class="brand" href="../index.html">Michael Wingfield</a>
+      <ul>
+        <li><a href="../index.html#work">Work</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="case-hero">
+    <div class="wrap">
+      <a class="back" href="../index.html#work">← All work</a>
+      <div class="top">
+        <img class="app-icon" src="../assets/vicomp/icon.png" alt="ViComp icon">
+        <div>
+          <h1>ViComp</h1>
+          <p class="tagline">Counseling sessions in, county invoices out.</p>
+        </div>
+      </div>
+      <p class="intro">
+        Counselors who treat crime victims can bill the county's victim's compensation program for
+        those sessions. ViComp keeps the counties, clinicians, clients, and sessions in one place, and
+        rolls a client's unbilled sessions into an invoice ready to print or save as a PDF. Everything
+        it stores stays on the Mac it was entered on.
+      </p>
+      <div class="store-row">
+        <a class="store-btn" href="https://github.com/Kenoshen/vicomp/releases/latest/download/ViComp.dmg">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16l-5-5 1.4-1.4 2.6 2.6V3h2v9.2l2.6-2.6L17 11l-5 5zM5 19h14v2H5z"/></svg>
+          Download for Mac
+        </a>
+        <a class="store-btn light" href="https://github.com/Kenoshen/vicomp">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg>
+          Source on GitHub
+        </a>
+      </div>
+      <ul class="facts">
+        <li><span>Platform</span> <strong>macOS 13+</strong></li>
+        <li><span>Built with</span> <strong>Swift · SwiftUI · SQLite</strong></li>
+        <li><span>Distribution</span> <strong>Signed &amp; notarized DMG</strong></li>
+        <li><span>Price</span> <strong>Free</strong></li>
+      </ul>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">How it works</p>
+        <h2>From session to invoice</h2>
+      </div>
+      <div>
+        <p>
+          Add the counties that pay, the clinicians who see clients, and each client with their county,
+          clinician, and claim number. Log sessions as they happen: date, minutes, amount, and CPT code,
+          prefilled from your defaults.
+        </p>
+        <p>
+          When it's time to bill, start an invoice for a client and ViComp collects every session not
+          yet invoiced. Invoices move from draft to sent to paid, and the Overview shows what's unbilled,
+          outstanding, and paid at a glance.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Under the hood</p>
+      <h2>Built for sensitive records</h2>
+      <p class="section-sub">Client names, birth dates, and claim numbers don't belong on someone else's server.</p>
+
+      <div class="challenges">
+        <article class="challenge" style="--c: var(--vc-pink)">
+          <div class="num">1</div>
+          <div>
+            <h3>Nothing leaves the Mac</h3>
+            <p>
+              All data lives in one SQLite file in Application Support, in a folder only the user's account
+              can read. There's no server, analytics, crash reporting, or web view, and invoice PDFs are
+              drawn on the device. The only code that goes online is the Sparkle update check, with system
+              profiling off and no update installed without asking. Backups are a full copy of the database
+              to a file the user picks.
+            </p>
+            <ul class="tags"><li>Local-only</li><li>SQLite</li><li>File permissions</li><li>Sparkle</li></ul>
+          </div>
+        </article>
+
+        <article class="challenge" style="--c: var(--vc-orchid)">
+          <div class="num">2</div>
+          <div>
+            <h3>Invoices you can't double-bill</h3>
+            <p>
+              Once a session is on an invoice it's locked: it can't be edited, deleted, or billed again
+              until that invoice is deleted. Money is stored as integer cents, so totals never drift. A
+              clinician's own address and IDs override the practice details on their invoices, and blank
+              fields fall back to Settings. PDFs are US Letter and split across pages when a client has a
+              long list of sessions.
+            </p>
+            <ul class="tags"><li>SwiftUI</li><li>PDF rendering</li><li>Printing</li></ul>
+          </div>
+        </article>
+
+        <article class="challenge" style="--c: var(--vc-violet)">
+          <div class="num">3</div>
+          <div>
+            <h3>No dependencies, tested core</h3>
+            <p>
+              Storage, invoicing, money, and pagination live in a core module with no UI, talking to the
+              system's own <code>libsqlite3</code> with no third-party packages, so <code>swift test</code>
+              covers it. Schema migrations are tracked with <code>PRAGMA user_version</code>. Pushing a
+              version tag runs GitHub Actions to test, build a universal binary, sign and notarize it, and
+              publish the DMG with a signed update feed.
+            </p>
+            <ul class="tags"><li>Swift Package Manager</li><li>XCTest</li><li>GitHub Actions</li><li>Notarization</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Keyboard</p>
+      <h2>Shortcuts for the common jobs</h2>
+      <p class="section-sub">A Mac app should work like one.</p>
+      <table class="keys">
+        <thead><tr><th>Key</th><th>Effect</th></tr></thead>
+        <tbody>
+          <tr><td>⌘1–⌘7</td><td>Switch sections</td></tr>
+          <tr><td>⌘N</td><td>Add a session</td></tr>
+          <tr><td>⇧⌘N</td><td>Add a client</td></tr>
+          <tr><td>⇧⌘I</td><td>Start an invoice</td></tr>
+          <tr><td>⌘S / ⌘P</td><td>Save an invoice as PDF / print it</td></tr>
+          <tr><td>⇧⌘B</td><td>Back up your data</td></tr>
+          <tr><td>⌘,</td><td>Settings</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="next">
+    <div class="wrap">
+      <h2>Try it</h2>
+      <p class="section-sub">Free for macOS 13 and later. Open the DMG and drag ViComp to Applications. It checks for updates once a day and asks before installing one.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://github.com/Kenoshen/vicomp/releases/latest/download/ViComp.dmg">Download for Mac</a>
+        <a class="btn" href="https://github.com/Kenoshen/vicomp">Source on GitHub</a>
+        <a class="btn" href="../index.html#work">← Back to all work</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>© 2026 Michael Wingfield</footer>
+</body>
+</html>
